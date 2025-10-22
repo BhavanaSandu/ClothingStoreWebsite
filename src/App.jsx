@@ -30,6 +30,11 @@ function App() {
         </div>
 
         <div className="bg-white shadow rounded-xl p-6 text-center hover:shadow-lg transition">
+          <h3 className="text-xl font-semibold mb-2">🚀 Fast</h3>
+          <p className="text-gray-600">Tailwind Simplifies Your Daily Tasks.</p>
+        </div>
+
+        <div className="bg-white shadow rounded-xl p-6 text-center hover:shadow-lg transition">
           <h3 className="text-xl font-semibold mb-2">📱 Responsive</h3>
           <p className="text-gray-600">Your site looks great on all devices automatically.</p>
         </div>
